@@ -1,0 +1,13 @@
+{
+  "name": "antigravity-computer-use",
+  "displayName": "Windows 电脑操控",
+  "description": "Windows desktop control for Antigravity. Inspect native windows with UI Automation, screenshots, and OCR, and batch actions when the interface is stable.",
+  "version": "2.0.0",
+  "author": "palelunar",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开记事本，输入一行测试文字并核对",
+    "看看我屏幕上现在开着哪些窗口",
+    "把当前前台窗口截图并读出里面的文字"
+  ]
+}

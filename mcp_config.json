@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "wcu": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/engine/server.mjs"
+      ],
+      "env": {
+        "WCU_TOOL_MODE": "full"
+      }
+    }
+  }
+}

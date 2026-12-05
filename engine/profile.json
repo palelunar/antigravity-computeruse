@@ -1,0 +1,6 @@
+{
+  "name": "antigravity-computer-use",
+  "product": "Antigravity",
+  "instructions": "Identify and inspect the intended Windows window. When the layout will stay stable and target controls are known, use batch to execute consecutive steps without intermediate screenshots. Observe again after opening a dialog, switching views, or submitting. Use verifyElementId to read back a known result control. Use the browser subagent for ordinary web pages.",
+  "batching": true
+}
