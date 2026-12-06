@@ -2,7 +2,7 @@
   "name": "antigravity-computer-use",
   "displayName": "Windows 电脑操控",
   "description": "Windows desktop control for Antigravity. Inspect native windows with UI Automation, screenshots, and OCR, and batch actions when the interface is stable.",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "palelunar",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
